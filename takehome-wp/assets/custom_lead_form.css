@@ -1,0 +1,412 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap');
+
+.wp-block-group.has-global-padding.is-layout-constrained.wp-block-group-is-layout-constrained {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.clc-form {
+  --bg-color: #eff3f8;
+  --main-font: "Exo", sans-serif;
+  --form-bg-color: #fafafa;
+  --submit-btn-color: #4e99cd;
+  --submit-btn-hover: #09beec;
+
+  --error-bg-color: #ffdddd;
+  --error-border-color: red;
+  --success-bg-color: #ddffdd;
+  --success-border-color: lime;
+
+  --card-shadow: 0px 4px 44px -1px #00000012;
+
+  --black: #000;
+  --light-grey: #b1bcca;
+  --dash-grey: #949494;
+  --grey: #686868;
+  --white: #fff;
+
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+  max-width: unset;
+  background-color: var(--bg-color);
+  margin: 0;
+}
+
+.clc-form hr {
+  border: none;
+  border-top: 1px dashed var(--dash-grey);
+  max-width: 716px;
+  height: 1px;
+}
+
+.clc-form-message {
+  display: none;
+  position: absolute;
+  font-family: var(--main-font);
+  font-weight: 700;
+  font-size: 21px;
+  color: var(--black);
+  top: 35px;
+  right: 50%;
+  transform: translateX(50%);
+  padding: 10px;
+  max-width: 700px;
+  z-index: 2;
+}
+
+.clc-form-message.error {
+  display: block;
+  background-color: var(--error-bg-color);
+  color: var(--black);
+  border: 1px solid var(--error-border-color);
+}
+
+.clc-form-message.success {
+  display: block;
+  background-color: var(--success-bg-color);
+  color: var(--black);
+  border: 1px solid var(--success-border-color);
+}
+
+.submit-message h2 {
+  font-family: var(--main-font);
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--light-grey);
+  text-align: center;
+  text-transform: uppercase;
+  margin: 0;
+  padding: 60px 0 50px 0;
+  margin-block-start: 0;
+  margin-block-end: 0;
+  margin-inline-start: 0;
+  margin-inline-end: 0;
+}
+
+.clc-container {
+  position: relative;
+  max-width: 974px;
+  min-height: 705px;
+  background-color: var(--form-bg-color);
+  box-shadow: var(--card-shadow);
+  margin: 0 auto;
+}
+
+.clc-container:after {
+  content: '';
+  position: absolute;
+  bottom: 12px;
+  right: 11px;
+  width: 301px;
+  height: 280px;
+  background: url("images/form-image-desktop.png");
+  background-size: cover;
+}
+
+.clc-inner {
+  align-content: center;
+  padding: 37px 66px;
+  max-height: 705px;
+  max-width: 716px;
+}
+
+.clc-top-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 39px;
+}
+
+.clc-top-wrapper h3 {
+  font-family: var(--main-font);
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin: 0 0 0 -3px;
+  color: var(--black);
+}
+
+.clc-top-wrapper h5 {
+  font-family: var(--main-font);
+  font-weight: 400;
+  font-size: 19px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--grey);
+  margin: 0;
+}
+
+.clc-form-container {
+  max-width: 713px;
+}
+
+.clc-form-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 31px;
+  column-gap: 43px;
+  margin-bottom: 54px;
+}
+
+.clc-field-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.clc-field-group label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.clc-field-group select,
+.clc-field-group select option,
+.clc-field-group input::placeholder,
+.clc-field-group.dob input[type=text] {
+  font-family: var(--main-font);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--black);
+  transform: translateY(-2px);
+}
+
+.clc-field-group input,
+.clc-field-group select {
+  height: 46px;
+  background-color: transparent;
+  border: 1px solid var(--grey);
+}
+
+.clc-field-group input {
+  padding: 0 14px;
+}
+
+.clc-field-group select {
+  height: 48px;
+  -webkit-appearance: none;
+  padding: 0px 0px 3px 14px;
+  transform: translateY(0);
+}
+
+.clc-field-group.country {
+  position: relative;
+}
+
+.clc-field-group.country:after {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 5px;
+  right: 10px;
+  bottom: 20px;
+  background: url("images/caret.png");
+  background-size: contain;
+}
+
+.clc-field-group.dob {
+  position: relative;
+}
+
+.clc-field-group.dob input {
+  position: relative;
+  -webkit-appearance: none;
+  padding: 0;
+}
+
+.clc-field-group.dob input[type=text] {
+  padding: 0 14px;
+  transform: translateY(0);
+}
+
+.clc-field-group.tos {
+  flex-direction: row;
+  align-items: center;
+  margin: 44px 0 34px 0;
+}
+
+.clc-field-group.tos input[type=checkbox] {
+  width: 24px !important;
+  height: 24px !important;
+  border: 1px solid var(--grey);
+  margin: 0 15px 0 0;
+  flex-shrink: 0;
+}
+
+.clc-field-group.tos input[type=checkbox]:checked {
+  position: relative;
+  appearance:none;
+  -webkit-appearance:none;
+  -moz-appearance:none;
+  background-color: transparent;
+  background: url("images/checkmark.png");
+  background-size: unset;
+  background-position-x: 4px;
+  background-position-y: 4px;
+  background-repeat: no-repeat;
+  padding: 0;
+}
+
+.clc-field-group.tos label {
+  font-weight: normal;
+  font-family: var(--main-font);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 168%;
+  letter-spacing: 0;
+  margin: 0;
+}
+
+.clc-field-group.tos label span {
+  font-weight: 700;
+  letter-spacing: 0%;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-offset: 0%;
+  text-decoration-thickness: 0%;
+}
+
+.clc-submit-btn {
+  font-family: var(--main-font);
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: 0;
+  text-align: center;
+  text-transform: uppercase;
+  width: 173px;
+  height: 52px;
+  border: none;
+  cursor: pointer;
+  color: var(--white);
+  background-color: var(--submit-btn-color);
+  margin-left: -2px;
+}
+
+.clc-submit-btn:hover {
+  background-color: var(--submit-btn-hover);
+}
+
+::-webkit-datetime-edit {
+  padding: 1em;
+}
+
+/* There's a bug with Mozilla's calendar date picker icon
+ * As a result, I decided to omit it to keep functionality between browsers
+ * The styles are included below to add the custom calendar icon
+ * https://bugzilla.mozilla.org/show_bug.cgi?id=1812397
+*/
+
+/* .clc-field-group.dob:after { */
+/*   content: ""; */
+/*   position: absolute; */
+/*   width: 18px; */
+/*   height: 18px; */
+/*   right: 10px; */
+/*   bottom: 15px; */
+/*   background: url(images/calendar.png); */
+/*   background-size: contain; */
+/* } */
+
+::-webkit-calendar-picker-indicator {
+  /* opacity: 0; */
+  /* z-index: 1; */
+  margin-right: 8px;
+  padding: 3px;
+}
+
+@media (max-width: 1024px) {
+  .clc-form {
+    width: unset;
+    padding: 0 20px;
+  }
+
+  .clc-form hr {
+    display: none;
+  }
+
+  .clc-form-message {
+    font-size: 17px;
+    min-width: 70%;
+    top: 15px;
+  }
+
+  .submit-message h2 {
+    font-size: 20px;
+    padding: 30px 0;
+    margin: 0;
+  }
+
+  .clc-top-wrapper {
+    gap: 13px;
+    margin-bottom: 27px;
+  }
+
+  .clc-container:after {
+    width: 239px;
+    height: 212px;
+    left: 51%;
+    right: 0;
+    bottom: -64px;
+    transform: translateX(-50%);
+  }
+
+  .clc-inner {
+    max-height: unset;
+    padding: 35px 21px 165px 21px;
+    justify-self: center;
+  }
+
+  .clc-top-wrapper h3 {
+    font-size: 15px;
+  }
+
+  .clc-top-wrapper h5 {
+    font-size: 14px;
+  }
+
+  .clc-form-fields {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    margin-bottom: 0;
+  }
+
+  .clc-field-group input,
+  .clc-field-group select {
+    height: 41px;
+    padding: 0 12px;
+  }
+
+  .clc-field-group select,
+  .clc-field-group select option,
+  .clc-field-group input::placeholder {
+    font-size: 13px;
+  }
+
+  .clc-field-group.country:after {
+    right: 9px;
+    bottom: 16px;
+  }
+
+  .clc-field-group.tos {
+    margin: 27px 0 34px 0;
+  }
+
+  .clc-field-group.tos label {
+    font-size: 13px;
+  }
+
+  .clc-field-group.tos input[type=checkbox] {
+    margin: 0 13px 0 0;
+  }
+
+  .clc-submit-btn {
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-left: 0;
+  }
+}
